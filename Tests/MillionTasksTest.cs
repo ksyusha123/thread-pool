@@ -9,16 +9,28 @@ public static class MillionTasksTest
 {
     public static bool Run()
     {
+        var pool = new AdaptiveStealingThreadPool();
+        try
+        {
+            return Run(pool);
+        }
+        finally
+        {
+            pool.StopController();
+        }
+    }
+
+    private static bool Run(AdaptiveStealingThreadPool pool)
+    {
         const int taskCount = 1_000_000;
         var timeout = TimeSpan.FromSeconds(30);
         var executions = new int[taskCount];
         long checksum = 0;
         var completed = new CountdownEvent(taskCount);
-        var pool = new StealingThreadPool();
         var timer = Stopwatch.StartNew();
 
-        Console.WriteLine($"StealingThreadPool: {taskCount:N0} tasks, " +
-                          $"{Environment.ProcessorCount} workers, timeout {timeout.TotalSeconds}s");
+        Console.WriteLine($"AdaptiveStealingThreadPool: {taskCount:N0} tasks, " +
+                          $"initial {pool.TargetThreadCount} workers, timeout {timeout.TotalSeconds}s");
 
         for (var i = 0; i < taskCount; i++)
         {

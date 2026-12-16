@@ -1,0 +1,1223 @@
+{
+  "RecordedAtUtc": "2026-12-16T11:41:54.1184775+00:00",
+  "Runtime": ".NET 10.0.15",
+  "OS": "Microsoft Windows 10.0.26200",
+  "Architecture": "X64",
+  "ProcessorCount": 16,
+  "Build": "Release",
+  "Repetitions": 10,
+  "DotNetLimits": {
+    "MinWorkers": 16,
+    "MaxWorkers": 32767
+  },
+  "AutoScaling": {
+    "MinThreads": 16,
+    "MaxThreads": 64,
+    "CheckIntervalMs": 250,
+    "ScaleUpDelayMs": 1000,
+    "IdleTimeoutMs": 30000
+  },
+  "Method": "Sequential fresh processes; short scheduler/JIT warmup; adaptation included; pool construction excluded; no .NET thread limits changed.",
+  "Samples": [
+    {
+      "Configuration": {
+        "Workload": "cpu",
+        "Mode": "fixed",
+        "Repetition": 1,
+        "InitialThreads": 16,
+        "MaxThreads": 64,
+        "TaskCount": 19200,
+        "CpuIterations": 3489183,
+        "SleepMs": 50
+      },
+      "ElapsedMs": 10686.7861,
+      "EnqueueMs": 30.8723,
+      "CpuMs": 157968.75,
+      "TasksPerSecond": 1796.6112374982408,
+      "PeakBusyWorkers": 16,
+      "PeakThreadCount": 16,
+      "ParticipatingThreads": 16,
+      "Checksum": 17259960247740696625
+    },
+    {
+      "Configuration": {
+        "Workload": "cpu",
+        "Mode": "automatic",
+        "Repetition": 1,
+        "InitialThreads": 16,
+        "MaxThreads": 64,
+        "TaskCount": 19200,
+        "CpuIterations": 3489183,
+        "SleepMs": 50
+      },
+      "ElapsedMs": 12029.8607,
+      "EnqueueMs": 42.8366,
+      "CpuMs": 162203.125,
+      "TasksPerSecond": 1596.0284560901025,
+      "PeakBusyWorkers": 24,
+      "PeakThreadCount": 24,
+      "ParticipatingThreads": 24,
+      "Checksum": 17259960247740696625
+    },
+    {
+      "Configuration": {
+        "Workload": "cpu",
+        "Mode": "dotnet",
+        "Repetition": 1,
+        "InitialThreads": 16,
+        "MaxThreads": 64,
+        "TaskCount": 19200,
+        "CpuIterations": 3489183,
+        "SleepMs": 50
+      },
+      "ElapsedMs": 11964.784,
+      "EnqueueMs": 39.741,
+      "CpuMs": 164515.625,
+      "TasksPerSecond": 1604.7092868538205,
+      "PeakBusyWorkers": 21,
+      "PeakThreadCount": 21,
+      "ParticipatingThreads": 21,
+      "Checksum": 17259960247740696625
+    },
+    {
+      "Configuration": {
+        "Workload": "cpu",
+        "Mode": "automatic",
+        "Repetition": 2,
+        "InitialThreads": 16,
+        "MaxThreads": 64,
+        "TaskCount": 19200,
+        "CpuIterations": 3489183,
+        "SleepMs": 50
+      },
+      "ElapsedMs": 11999.9417,
+      "EnqueueMs": 58.3567,
+      "CpuMs": 161781.25,
+      "TasksPerSecond": 1600.007773371099,
+      "PeakBusyWorkers": 24,
+      "PeakThreadCount": 24,
+      "ParticipatingThreads": 24,
+      "Checksum": 17259960247740696625
+    },
+    {
+      "Configuration": {
+        "Workload": "cpu",
+        "Mode": "dotnet",
+        "Repetition": 2,
+        "InitialThreads": 16,
+        "MaxThreads": 64,
+        "TaskCount": 19200,
+        "CpuIterations": 3489183,
+        "SleepMs": 50
+      },
+      "ElapsedMs": 11603.7087,
+      "EnqueueMs": 242.3162,
+      "CpuMs": 162156.25,
+      "TasksPerSecond": 1654.6433986230627,
+      "PeakBusyWorkers": 26,
+      "PeakThreadCount": 26,
+      "ParticipatingThreads": 26,
+      "Checksum": 17259960247740696625
+    },
+    {
+      "Configuration": {
+        "Workload": "cpu",
+        "Mode": "fixed",
+        "Repetition": 2,
+        "InitialThreads": 16,
+        "MaxThreads": 64,
+        "TaskCount": 19200,
+        "CpuIterations": 3489183,
+        "SleepMs": 50
+      },
+      "ElapsedMs": 10842.0067,
+      "EnqueueMs": 62.1438,
+      "CpuMs": 159265.625,
+      "TasksPerSecond": 1770.8898851722715,
+      "PeakBusyWorkers": 16,
+      "PeakThreadCount": 16,
+      "ParticipatingThreads": 16,
+      "Checksum": 17259960247740696625
+    },
+    {
+      "Configuration": {
+        "Workload": "cpu",
+        "Mode": "dotnet",
+        "Repetition": 3,
+        "InitialThreads": 16,
+        "MaxThreads": 64,
+        "TaskCount": 19200,
+        "CpuIterations": 3489183,
+        "SleepMs": 50
+      },
+      "ElapsedMs": 11447.1843,
+      "EnqueueMs": 30.7193,
+      "CpuMs": 161890.625,
+      "TasksPerSecond": 1677.2683567259417,
+      "PeakBusyWorkers": 19,
+      "PeakThreadCount": 19,
+      "ParticipatingThreads": 19,
+      "Checksum": 17259960247740696625
+    },
+    {
+      "Configuration": {
+        "Workload": "cpu",
+        "Mode": "fixed",
+        "Repetition": 3,
+        "InitialThreads": 16,
+        "MaxThreads": 64,
+        "TaskCount": 19200,
+        "CpuIterations": 3489183,
+        "SleepMs": 50
+      },
+      "ElapsedMs": 10798.2137,
+      "EnqueueMs": 35.1181,
+      "CpuMs": 159984.375,
+      "TasksPerSecond": 1778.0718675719486,
+      "PeakBusyWorkers": 16,
+      "PeakThreadCount": 16,
+      "ParticipatingThreads": 16,
+      "Checksum": 17259960247740696625
+    },
+    {
+      "Configuration": {
+        "Workload": "cpu",
+        "Mode": "automatic",
+        "Repetition": 3,
+        "InitialThreads": 16,
+        "MaxThreads": 64,
+        "TaskCount": 19200,
+        "CpuIterations": 3489183,
+        "SleepMs": 50
+      },
+      "ElapsedMs": 10834.1147,
+      "EnqueueMs": 40.6404,
+      "CpuMs": 161625,
+      "TasksPerSecond": 1772.1798717896165,
+      "PeakBusyWorkers": 23,
+      "PeakThreadCount": 23,
+      "ParticipatingThreads": 23,
+      "Checksum": 17259960247740696625
+    },
+    {
+      "Configuration": {
+        "Workload": "cpu",
+        "Mode": "fixed",
+        "Repetition": 4,
+        "InitialThreads": 16,
+        "MaxThreads": 64,
+        "TaskCount": 19200,
+        "CpuIterations": 3489183,
+        "SleepMs": 50
+      },
+      "ElapsedMs": 10783.2566,
+      "EnqueueMs": 43.6089,
+      "CpuMs": 160921.875,
+      "TasksPerSecond": 1780.5381724849244,
+      "PeakBusyWorkers": 16,
+      "PeakThreadCount": 16,
+      "ParticipatingThreads": 16,
+      "Checksum": 17259960247740696625
+    },
+    {
+      "Configuration": {
+        "Workload": "cpu",
+        "Mode": "automatic",
+        "Repetition": 4,
+        "InitialThreads": 16,
+        "MaxThreads": 64,
+        "TaskCount": 19200,
+        "CpuIterations": 3489183,
+        "SleepMs": 50
+      },
+      "ElapsedMs": 10440.6411,
+      "EnqueueMs": 41.4005,
+      "CpuMs": 155609.375,
+      "TasksPerSecond": 1838.967532367337,
+      "PeakBusyWorkers": 23,
+      "PeakThreadCount": 23,
+      "ParticipatingThreads": 23,
+      "Checksum": 17259960247740696625
+    },
+    {
+      "Configuration": {
+        "Workload": "cpu",
+        "Mode": "dotnet",
+        "Repetition": 4,
+        "InitialThreads": 16,
+        "MaxThreads": 64,
+        "TaskCount": 19200,
+        "CpuIterations": 3489183,
+        "SleepMs": 50
+      },
+      "ElapsedMs": 10517.1873,
+      "EnqueueMs": 31.339,
+      "CpuMs": 155984.375,
+      "TasksPerSecond": 1825.5831575805444,
+      "PeakBusyWorkers": 21,
+      "PeakThreadCount": 21,
+      "ParticipatingThreads": 21,
+      "Checksum": 17259960247740696625
+    },
+    {
+      "Configuration": {
+        "Workload": "cpu",
+        "Mode": "automatic",
+        "Repetition": 5,
+        "InitialThreads": 16,
+        "MaxThreads": 64,
+        "TaskCount": 19200,
+        "CpuIterations": 3489183,
+        "SleepMs": 50
+      },
+      "ElapsedMs": 10444.8404,
+      "EnqueueMs": 41.5965,
+      "CpuMs": 154781.25,
+      "TasksPerSecond": 1838.2281839366353,
+      "PeakBusyWorkers": 23,
+      "PeakThreadCount": 23,
+      "ParticipatingThreads": 23,
+      "Checksum": 17259960247740696625
+    },
+    {
+      "Configuration": {
+        "Workload": "cpu",
+        "Mode": "dotnet",
+        "Repetition": 5,
+        "InitialThreads": 16,
+        "MaxThreads": 64,
+        "TaskCount": 19200,
+        "CpuIterations": 3489183,
+        "SleepMs": 50
+      },
+      "ElapsedMs": 11326.5469,
+      "EnqueueMs": 27.6617,
+      "CpuMs": 161765.625,
+      "TasksPerSecond": 1695.1326975037732,
+      "PeakBusyWorkers": 20,
+      "PeakThreadCount": 20,
+      "ParticipatingThreads": 20,
+      "Checksum": 17259960247740696625
+    },
+    {
+      "Configuration": {
+        "Workload": "cpu",
+        "Mode": "fixed",
+        "Repetition": 5,
+        "InitialThreads": 16,
+        "MaxThreads": 64,
+        "TaskCount": 19200,
+        "CpuIterations": 3489183,
+        "SleepMs": 50
+      },
+      "ElapsedMs": 10458.9928,
+      "EnqueueMs": 35.8112,
+      "CpuMs": 157218.75,
+      "TasksPerSecond": 1835.740818178974,
+      "PeakBusyWorkers": 16,
+      "PeakThreadCount": 16,
+      "ParticipatingThreads": 16,
+      "Checksum": 17259960247740696625
+    },
+    {
+      "Configuration": {
+        "Workload": "cpu",
+        "Mode": "dotnet",
+        "Repetition": 6,
+        "InitialThreads": 16,
+        "MaxThreads": 64,
+        "TaskCount": 19200,
+        "CpuIterations": 3489183,
+        "SleepMs": 50
+      },
+      "ElapsedMs": 10735.033,
+      "EnqueueMs": 30.2437,
+      "CpuMs": 160953.125,
+      "TasksPerSecond": 1788.536653776472,
+      "PeakBusyWorkers": 19,
+      "PeakThreadCount": 19,
+      "ParticipatingThreads": 19,
+      "Checksum": 17259960247740696625
+    },
+    {
+      "Configuration": {
+        "Workload": "cpu",
+        "Mode": "fixed",
+        "Repetition": 6,
+        "InitialThreads": 16,
+        "MaxThreads": 64,
+        "TaskCount": 19200,
+        "CpuIterations": 3489183,
+        "SleepMs": 50
+      },
+      "ElapsedMs": 10433.9969,
+      "EnqueueMs": 72.7805,
+      "CpuMs": 157140.625,
+      "TasksPerSecond": 1840.1385570662762,
+      "PeakBusyWorkers": 16,
+      "PeakThreadCount": 16,
+      "ParticipatingThreads": 16,
+      "Checksum": 17259960247740696625
+    },
+    {
+      "Configuration": {
+        "Workload": "cpu",
+        "Mode": "automatic",
+        "Repetition": 6,
+        "InitialThreads": 16,
+        "MaxThreads": 64,
+        "TaskCount": 19200,
+        "CpuIterations": 3489183,
+        "SleepMs": 50
+      },
+      "ElapsedMs": 10653.84,
+      "EnqueueMs": 29.056,
+      "CpuMs": 156421.875,
+      "TasksPerSecond": 1802.1671059448986,
+      "PeakBusyWorkers": 23,
+      "PeakThreadCount": 23,
+      "ParticipatingThreads": 23,
+      "Checksum": 17259960247740696625
+    },
+    {
+      "Configuration": {
+        "Workload": "cpu",
+        "Mode": "fixed",
+        "Repetition": 7,
+        "InitialThreads": 16,
+        "MaxThreads": 64,
+        "TaskCount": 19200,
+        "CpuIterations": 3489183,
+        "SleepMs": 50
+      },
+      "ElapsedMs": 10364.0616,
+      "EnqueueMs": 26.1864,
+      "CpuMs": 155453.125,
+      "TasksPerSecond": 1852.5555656674214,
+      "PeakBusyWorkers": 16,
+      "PeakThreadCount": 16,
+      "ParticipatingThreads": 16,
+      "Checksum": 17259960247740696625
+    },
+    {
+      "Configuration": {
+        "Workload": "cpu",
+        "Mode": "automatic",
+        "Repetition": 7,
+        "InitialThreads": 16,
+        "MaxThreads": 64,
+        "TaskCount": 19200,
+        "CpuIterations": 3489183,
+        "SleepMs": 50
+      },
+      "ElapsedMs": 11021.4018,
+      "EnqueueMs": 30.3294,
+      "CpuMs": 162562.5,
+      "TasksPerSecond": 1742.0651518212503,
+      "PeakBusyWorkers": 23,
+      "PeakThreadCount": 23,
+      "ParticipatingThreads": 23,
+      "Checksum": 17259960247740696625
+    },
+    {
+      "Configuration": {
+        "Workload": "cpu",
+        "Mode": "dotnet",
+        "Repetition": 7,
+        "InitialThreads": 16,
+        "MaxThreads": 64,
+        "TaskCount": 19200,
+        "CpuIterations": 3489183,
+        "SleepMs": 50
+      },
+      "ElapsedMs": 10753.3553,
+      "EnqueueMs": 29.6548,
+      "CpuMs": 160250,
+      "TasksPerSecond": 1785.4892230706819,
+      "PeakBusyWorkers": 18,
+      "PeakThreadCount": 18,
+      "ParticipatingThreads": 18,
+      "Checksum": 17259960247740696625
+    },
+    {
+      "Configuration": {
+        "Workload": "cpu",
+        "Mode": "automatic",
+        "Repetition": 8,
+        "InitialThreads": 16,
+        "MaxThreads": 64,
+        "TaskCount": 19200,
+        "CpuIterations": 3489183,
+        "SleepMs": 50
+      },
+      "ElapsedMs": 10728.734,
+      "EnqueueMs": 38.6812,
+      "CpuMs": 162328.125,
+      "TasksPerSecond": 1789.5867303635266,
+      "PeakBusyWorkers": 23,
+      "PeakThreadCount": 23,
+      "ParticipatingThreads": 23,
+      "Checksum": 17259960247740696625
+    },
+    {
+      "Configuration": {
+        "Workload": "cpu",
+        "Mode": "dotnet",
+        "Repetition": 8,
+        "InitialThreads": 16,
+        "MaxThreads": 64,
+        "TaskCount": 19200,
+        "CpuIterations": 3489183,
+        "SleepMs": 50
+      },
+      "ElapsedMs": 10785.2951,
+      "EnqueueMs": 23.8133,
+      "CpuMs": 160218.75,
+      "TasksPerSecond": 1780.2016376909332,
+      "PeakBusyWorkers": 17,
+      "PeakThreadCount": 17,
+      "ParticipatingThreads": 17,
+      "Checksum": 17259960247740696625
+    },
+    {
+      "Configuration": {
+        "Workload": "cpu",
+        "Mode": "fixed",
+        "Repetition": 8,
+        "InitialThreads": 16,
+        "MaxThreads": 64,
+        "TaskCount": 19200,
+        "CpuIterations": 3489183,
+        "SleepMs": 50
+      },
+      "ElapsedMs": 10883.9577,
+      "EnqueueMs": 38.1144,
+      "CpuMs": 159937.5,
+      "TasksPerSecond": 1764.064187790807,
+      "PeakBusyWorkers": 16,
+      "PeakThreadCount": 16,
+      "ParticipatingThreads": 16,
+      "Checksum": 17259960247740696625
+    },
+    {
+      "Configuration": {
+        "Workload": "cpu",
+        "Mode": "dotnet",
+        "Repetition": 9,
+        "InitialThreads": 16,
+        "MaxThreads": 64,
+        "TaskCount": 19200,
+        "CpuIterations": 3489183,
+        "SleepMs": 50
+      },
+      "ElapsedMs": 11981.3481,
+      "EnqueueMs": 23.7927,
+      "CpuMs": 163203.125,
+      "TasksPerSecond": 1602.4907914994974,
+      "PeakBusyWorkers": 20,
+      "PeakThreadCount": 20,
+      "ParticipatingThreads": 20,
+      "Checksum": 17259960247740696625
+    },
+    {
+      "Configuration": {
+        "Workload": "cpu",
+        "Mode": "fixed",
+        "Repetition": 9,
+        "InitialThreads": 16,
+        "MaxThreads": 64,
+        "TaskCount": 19200,
+        "CpuIterations": 3489183,
+        "SleepMs": 50
+      },
+      "ElapsedMs": 10749.5245,
+      "EnqueueMs": 39.0684,
+      "CpuMs": 157359.375,
+      "TasksPerSecond": 1786.1255165286614,
+      "PeakBusyWorkers": 16,
+      "PeakThreadCount": 16,
+      "ParticipatingThreads": 16,
+      "Checksum": 17259960247740696625
+    },
+    {
+      "Configuration": {
+        "Workload": "cpu",
+        "Mode": "automatic",
+        "Repetition": 9,
+        "InitialThreads": 16,
+        "MaxThreads": 64,
+        "TaskCount": 19200,
+        "CpuIterations": 3489183,
+        "SleepMs": 50
+      },
+      "ElapsedMs": 10187.344,
+      "EnqueueMs": 29.9128,
+      "CpuMs": 157046.875,
+      "TasksPerSecond": 1884.6914367473996,
+      "PeakBusyWorkers": 23,
+      "PeakThreadCount": 23,
+      "ParticipatingThreads": 23,
+      "Checksum": 17259960247740696625
+    },
+    {
+      "Configuration": {
+        "Workload": "cpu",
+        "Mode": "fixed",
+        "Repetition": 10,
+        "InitialThreads": 16,
+        "MaxThreads": 64,
+        "TaskCount": 19200,
+        "CpuIterations": 3489183,
+        "SleepMs": 50
+      },
+      "ElapsedMs": 10291.2818,
+      "EnqueueMs": 29.3506,
+      "CpuMs": 156359.375,
+      "TasksPerSecond": 1865.6568125459357,
+      "PeakBusyWorkers": 16,
+      "PeakThreadCount": 16,
+      "ParticipatingThreads": 16,
+      "Checksum": 17259960247740696625
+    },
+    {
+      "Configuration": {
+        "Workload": "cpu",
+        "Mode": "automatic",
+        "Repetition": 10,
+        "InitialThreads": 16,
+        "MaxThreads": 64,
+        "TaskCount": 19200,
+        "CpuIterations": 3489183,
+        "SleepMs": 50
+      },
+      "ElapsedMs": 10465.7661,
+      "EnqueueMs": 60.9481,
+      "CpuMs": 156531.25,
+      "TasksPerSecond": 1834.5527519480872,
+      "PeakBusyWorkers": 22,
+      "PeakThreadCount": 22,
+      "ParticipatingThreads": 22,
+      "Checksum": 17259960247740696625
+    },
+    {
+      "Configuration": {
+        "Workload": "cpu",
+        "Mode": "dotnet",
+        "Repetition": 10,
+        "InitialThreads": 16,
+        "MaxThreads": 64,
+        "TaskCount": 19200,
+        "CpuIterations": 3489183,
+        "SleepMs": 50
+      },
+      "ElapsedMs": 10957.7604,
+      "EnqueueMs": 31.8356,
+      "CpuMs": 159875,
+      "TasksPerSecond": 1752.1828639363205,
+      "PeakBusyWorkers": 17,
+      "PeakThreadCount": 17,
+      "ParticipatingThreads": 17,
+      "Checksum": 17259960247740696625
+    },
+    {
+      "Configuration": {
+        "Workload": "blocking",
+        "Mode": "fixed",
+        "Repetition": 1,
+        "InitialThreads": 16,
+        "MaxThreads": 64,
+        "TaskCount": 5120,
+        "CpuIterations": 3489183,
+        "SleepMs": 50
+      },
+      "ElapsedMs": 19877.0099,
+      "EnqueueMs": 1.4049,
+      "CpuMs": 187.5,
+      "TasksPerSecond": 257.5840141831393,
+      "PeakBusyWorkers": 16,
+      "PeakThreadCount": 16,
+      "ParticipatingThreads": 16,
+      "Checksum": 13109760
+    },
+    {
+      "Configuration": {
+        "Workload": "blocking",
+        "Mode": "automatic",
+        "Repetition": 1,
+        "InitialThreads": 16,
+        "MaxThreads": 64,
+        "TaskCount": 5120,
+        "CpuIterations": 3489183,
+        "SleepMs": 50
+      },
+      "ElapsedMs": 15284.4745,
+      "EnqueueMs": 0.7777,
+      "CpuMs": 203.125,
+      "TasksPerSecond": 334.98044044628426,
+      "PeakBusyWorkers": 26,
+      "PeakThreadCount": 26,
+      "ParticipatingThreads": 26,
+      "Checksum": 13109760
+    },
+    {
+      "Configuration": {
+        "Workload": "blocking",
+        "Mode": "dotnet",
+        "Repetition": 1,
+        "InitialThreads": 16,
+        "MaxThreads": 64,
+        "TaskCount": 5120,
+        "CpuIterations": 3489183,
+        "SleepMs": 50
+      },
+      "ElapsedMs": 16580.774,
+      "EnqueueMs": 3.2703,
+      "CpuMs": 187.5,
+      "TasksPerSecond": 308.7913748779158,
+      "PeakBusyWorkers": 27,
+      "PeakThreadCount": 27,
+      "ParticipatingThreads": 27,
+      "Checksum": 13109760
+    },
+    {
+      "Configuration": {
+        "Workload": "blocking",
+        "Mode": "automatic",
+        "Repetition": 2,
+        "InitialThreads": 16,
+        "MaxThreads": 64,
+        "TaskCount": 5120,
+        "CpuIterations": 3489183,
+        "SleepMs": 50
+      },
+      "ElapsedMs": 15178.5032,
+      "EnqueueMs": 0.7607,
+      "CpuMs": 171.875,
+      "TasksPerSecond": 337.319163328305,
+      "PeakBusyWorkers": 26,
+      "PeakThreadCount": 26,
+      "ParticipatingThreads": 26,
+      "Checksum": 13109760
+    },
+    {
+      "Configuration": {
+        "Workload": "blocking",
+        "Mode": "dotnet",
+        "Repetition": 2,
+        "InitialThreads": 16,
+        "MaxThreads": 64,
+        "TaskCount": 5120,
+        "CpuIterations": 3489183,
+        "SleepMs": 50
+      },
+      "ElapsedMs": 15252.6445,
+      "EnqueueMs": 3.9287,
+      "CpuMs": 140.625,
+      "TasksPerSecond": 335.67949479187035,
+      "PeakBusyWorkers": 30,
+      "PeakThreadCount": 30,
+      "ParticipatingThreads": 30,
+      "Checksum": 13109760
+    },
+    {
+      "Configuration": {
+        "Workload": "blocking",
+        "Mode": "fixed",
+        "Repetition": 2,
+        "InitialThreads": 16,
+        "MaxThreads": 64,
+        "TaskCount": 5120,
+        "CpuIterations": 3489183,
+        "SleepMs": 50
+      },
+      "ElapsedMs": 19922.2332,
+      "EnqueueMs": 1.0687,
+      "CpuMs": 78.125,
+      "TasksPerSecond": 256.99930066073114,
+      "PeakBusyWorkers": 16,
+      "PeakThreadCount": 16,
+      "ParticipatingThreads": 16,
+      "Checksum": 13109760
+    },
+    {
+      "Configuration": {
+        "Workload": "blocking",
+        "Mode": "dotnet",
+        "Repetition": 3,
+        "InitialThreads": 16,
+        "MaxThreads": 64,
+        "TaskCount": 5120,
+        "CpuIterations": 3489183,
+        "SleepMs": 50
+      },
+      "ElapsedMs": 15737.3798,
+      "EnqueueMs": 3.0237,
+      "CpuMs": 203.125,
+      "TasksPerSecond": 325.34005438440266,
+      "PeakBusyWorkers": 29,
+      "PeakThreadCount": 29,
+      "ParticipatingThreads": 29,
+      "Checksum": 13109760
+    },
+    {
+      "Configuration": {
+        "Workload": "blocking",
+        "Mode": "fixed",
+        "Repetition": 3,
+        "InitialThreads": 16,
+        "MaxThreads": 64,
+        "TaskCount": 5120,
+        "CpuIterations": 3489183,
+        "SleepMs": 50
+      },
+      "ElapsedMs": 19930.823,
+      "EnqueueMs": 0.7855,
+      "CpuMs": 78.125,
+      "TasksPerSecond": 256.8885389228533,
+      "PeakBusyWorkers": 16,
+      "PeakThreadCount": 16,
+      "ParticipatingThreads": 16,
+      "Checksum": 13109760
+    },
+    {
+      "Configuration": {
+        "Workload": "blocking",
+        "Mode": "automatic",
+        "Repetition": 3,
+        "InitialThreads": 16,
+        "MaxThreads": 64,
+        "TaskCount": 5120,
+        "CpuIterations": 3489183,
+        "SleepMs": 50
+      },
+      "ElapsedMs": 15155.0777,
+      "EnqueueMs": 0.8591,
+      "CpuMs": 500,
+      "TasksPerSecond": 337.840564156263,
+      "PeakBusyWorkers": 27,
+      "PeakThreadCount": 27,
+      "ParticipatingThreads": 27,
+      "Checksum": 13109760
+    },
+    {
+      "Configuration": {
+        "Workload": "blocking",
+        "Mode": "fixed",
+        "Repetition": 4,
+        "InitialThreads": 16,
+        "MaxThreads": 64,
+        "TaskCount": 5120,
+        "CpuIterations": 3489183,
+        "SleepMs": 50
+      },
+      "ElapsedMs": 19906.063,
+      "EnqueueMs": 0.8938,
+      "CpuMs": 187.5,
+      "TasksPerSecond": 257.208067712837,
+      "PeakBusyWorkers": 16,
+      "PeakThreadCount": 16,
+      "ParticipatingThreads": 16,
+      "Checksum": 13109760
+    },
+    {
+      "Configuration": {
+        "Workload": "blocking",
+        "Mode": "automatic",
+        "Repetition": 4,
+        "InitialThreads": 16,
+        "MaxThreads": 64,
+        "TaskCount": 5120,
+        "CpuIterations": 3489183,
+        "SleepMs": 50
+      },
+      "ElapsedMs": 15189.0881,
+      "EnqueueMs": 0.8955,
+      "CpuMs": 593.75,
+      "TasksPerSecond": 337.08409394241386,
+      "PeakBusyWorkers": 26,
+      "PeakThreadCount": 26,
+      "ParticipatingThreads": 26,
+      "Checksum": 13109760
+    },
+    {
+      "Configuration": {
+        "Workload": "blocking",
+        "Mode": "dotnet",
+        "Repetition": 4,
+        "InitialThreads": 16,
+        "MaxThreads": 64,
+        "TaskCount": 5120,
+        "CpuIterations": 3489183,
+        "SleepMs": 50
+      },
+      "ElapsedMs": 14607.2094,
+      "EnqueueMs": 3.2586,
+      "CpuMs": 328.125,
+      "TasksPerSecond": 350.51185067559857,
+      "PeakBusyWorkers": 28,
+      "PeakThreadCount": 28,
+      "ParticipatingThreads": 28,
+      "Checksum": 13109760
+    },
+    {
+      "Configuration": {
+        "Workload": "blocking",
+        "Mode": "automatic",
+        "Repetition": 5,
+        "InitialThreads": 16,
+        "MaxThreads": 64,
+        "TaskCount": 5120,
+        "CpuIterations": 3489183,
+        "SleepMs": 50
+      },
+      "ElapsedMs": 13931.7026,
+      "EnqueueMs": 0.7074,
+      "CpuMs": 328.125,
+      "TasksPerSecond": 367.5071272336807,
+      "PeakBusyWorkers": 26,
+      "PeakThreadCount": 26,
+      "ParticipatingThreads": 26,
+      "Checksum": 13109760
+    },
+    {
+      "Configuration": {
+        "Workload": "blocking",
+        "Mode": "dotnet",
+        "Repetition": 5,
+        "InitialThreads": 16,
+        "MaxThreads": 64,
+        "TaskCount": 5120,
+        "CpuIterations": 3489183,
+        "SleepMs": 50
+      },
+      "ElapsedMs": 15119.5127,
+      "EnqueueMs": 3.7131,
+      "CpuMs": 93.75,
+      "TasksPerSecond": 338.6352524443463,
+      "PeakBusyWorkers": 31,
+      "PeakThreadCount": 31,
+      "ParticipatingThreads": 31,
+      "Checksum": 13109760
+    },
+    {
+      "Configuration": {
+        "Workload": "blocking",
+        "Mode": "fixed",
+        "Repetition": 5,
+        "InitialThreads": 16,
+        "MaxThreads": 64,
+        "TaskCount": 5120,
+        "CpuIterations": 3489183,
+        "SleepMs": 50
+      },
+      "ElapsedMs": 19913.8985,
+      "EnqueueMs": 1.4149,
+      "CpuMs": 171.875,
+      "TasksPerSecond": 257.1068643339726,
+      "PeakBusyWorkers": 16,
+      "PeakThreadCount": 16,
+      "ParticipatingThreads": 16,
+      "Checksum": 13109760
+    },
+    {
+      "Configuration": {
+        "Workload": "blocking",
+        "Mode": "dotnet",
+        "Repetition": 6,
+        "InitialThreads": 16,
+        "MaxThreads": 64,
+        "TaskCount": 5120,
+        "CpuIterations": 3489183,
+        "SleepMs": 50
+      },
+      "ElapsedMs": 15189.1733,
+      "EnqueueMs": 4.0909,
+      "CpuMs": 296.875,
+      "TasksPerSecond": 337.08220315058225,
+      "PeakBusyWorkers": 30,
+      "PeakThreadCount": 30,
+      "ParticipatingThreads": 30,
+      "Checksum": 13109760
+    },
+    {
+      "Configuration": {
+        "Workload": "blocking",
+        "Mode": "fixed",
+        "Repetition": 6,
+        "InitialThreads": 16,
+        "MaxThreads": 64,
+        "TaskCount": 5120,
+        "CpuIterations": 3489183,
+        "SleepMs": 50
+      },
+      "ElapsedMs": 19784.1674,
+      "EnqueueMs": 0.7848,
+      "CpuMs": 234.375,
+      "TasksPerSecond": 258.7927961022004,
+      "PeakBusyWorkers": 16,
+      "PeakThreadCount": 16,
+      "ParticipatingThreads": 16,
+      "Checksum": 13109760
+    },
+    {
+      "Configuration": {
+        "Workload": "blocking",
+        "Mode": "automatic",
+        "Repetition": 6,
+        "InitialThreads": 16,
+        "MaxThreads": 64,
+        "TaskCount": 5120,
+        "CpuIterations": 3489183,
+        "SleepMs": 50
+      },
+      "ElapsedMs": 15173.0881,
+      "EnqueueMs": 0.7404,
+      "CpuMs": 562.5,
+      "TasksPerSecond": 337.43954864402326,
+      "PeakBusyWorkers": 27,
+      "PeakThreadCount": 27,
+      "ParticipatingThreads": 27,
+      "Checksum": 13109760
+    },
+    {
+      "Configuration": {
+        "Workload": "blocking",
+        "Mode": "fixed",
+        "Repetition": 7,
+        "InitialThreads": 16,
+        "MaxThreads": 64,
+        "TaskCount": 5120,
+        "CpuIterations": 3489183,
+        "SleepMs": 50
+      },
+      "ElapsedMs": 19890.0694,
+      "EnqueueMs": 0.7771,
+      "CpuMs": 343.75,
+      "TasksPerSecond": 257.4148886579551,
+      "PeakBusyWorkers": 16,
+      "PeakThreadCount": 16,
+      "ParticipatingThreads": 16,
+      "Checksum": 13109760
+    },
+    {
+      "Configuration": {
+        "Workload": "blocking",
+        "Mode": "automatic",
+        "Repetition": 7,
+        "InitialThreads": 16,
+        "MaxThreads": 64,
+        "TaskCount": 5120,
+        "CpuIterations": 3489183,
+        "SleepMs": 50
+      },
+      "ElapsedMs": 15306.1639,
+      "EnqueueMs": 0.7915,
+      "CpuMs": 765.625,
+      "TasksPerSecond": 334.5057607804657,
+      "PeakBusyWorkers": 26,
+      "PeakThreadCount": 26,
+      "ParticipatingThreads": 26,
+      "Checksum": 13109760
+    },
+    {
+      "Configuration": {
+        "Workload": "blocking",
+        "Mode": "dotnet",
+        "Repetition": 7,
+        "InitialThreads": 16,
+        "MaxThreads": 64,
+        "TaskCount": 5120,
+        "CpuIterations": 3489183,
+        "SleepMs": 50
+      },
+      "ElapsedMs": 15714.6473,
+      "EnqueueMs": 2.7897,
+      "CpuMs": 250,
+      "TasksPerSecond": 325.81068491432194,
+      "PeakBusyWorkers": 28,
+      "PeakThreadCount": 28,
+      "ParticipatingThreads": 28,
+      "Checksum": 13109760
+    },
+    {
+      "Configuration": {
+        "Workload": "blocking",
+        "Mode": "automatic",
+        "Repetition": 8,
+        "InitialThreads": 16,
+        "MaxThreads": 64,
+        "TaskCount": 5120,
+        "CpuIterations": 3489183,
+        "SleepMs": 50
+      },
+      "ElapsedMs": 15196.4442,
+      "EnqueueMs": 0.6977,
+      "CpuMs": 328.125,
+      "TasksPerSecond": 336.9209225931945,
+      "PeakBusyWorkers": 26,
+      "PeakThreadCount": 26,
+      "ParticipatingThreads": 26,
+      "Checksum": 13109760
+    },
+    {
+      "Configuration": {
+        "Workload": "blocking",
+        "Mode": "dotnet",
+        "Repetition": 8,
+        "InitialThreads": 16,
+        "MaxThreads": 64,
+        "TaskCount": 5120,
+        "CpuIterations": 3489183,
+        "SleepMs": 50
+      },
+      "ElapsedMs": 15993.1972,
+      "EnqueueMs": 3.3789,
+      "CpuMs": 421.875,
+      "TasksPerSecond": 320.1361138722156,
+      "PeakBusyWorkers": 28,
+      "PeakThreadCount": 28,
+      "ParticipatingThreads": 28,
+      "Checksum": 13109760
+    },
+    {
+      "Configuration": {
+        "Workload": "blocking",
+        "Mode": "fixed",
+        "Repetition": 8,
+        "InitialThreads": 16,
+        "MaxThreads": 64,
+        "TaskCount": 5120,
+        "CpuIterations": 3489183,
+        "SleepMs": 50
+      },
+      "ElapsedMs": 19896.6665,
+      "EnqueueMs": 0.8404,
+      "CpuMs": 296.875,
+      "TasksPerSecond": 257.32953809121744,
+      "PeakBusyWorkers": 16,
+      "PeakThreadCount": 16,
+      "ParticipatingThreads": 16,
+      "Checksum": 13109760
+    },
+    {
+      "Configuration": {
+        "Workload": "blocking",
+        "Mode": "dotnet",
+        "Repetition": 9,
+        "InitialThreads": 16,
+        "MaxThreads": 64,
+        "TaskCount": 5120,
+        "CpuIterations": 3489183,
+        "SleepMs": 50
+      },
+      "ElapsedMs": 15167.9214,
+      "EnqueueMs": 3.5684,
+      "CpuMs": 171.875,
+      "TasksPerSecond": 337.5544918105918,
+      "PeakBusyWorkers": 31,
+      "PeakThreadCount": 31,
+      "ParticipatingThreads": 31,
+      "Checksum": 13109760
+    },
+    {
+      "Configuration": {
+        "Workload": "blocking",
+        "Mode": "fixed",
+        "Repetition": 9,
+        "InitialThreads": 16,
+        "MaxThreads": 64,
+        "TaskCount": 5120,
+        "CpuIterations": 3489183,
+        "SleepMs": 50
+      },
+      "ElapsedMs": 19924.6468,
+      "EnqueueMs": 0.7352,
+      "CpuMs": 312.5,
+      "TasksPerSecond": 256.96816869044824,
+      "PeakBusyWorkers": 16,
+      "PeakThreadCount": 16,
+      "ParticipatingThreads": 16,
+      "Checksum": 13109760
+    },
+    {
+      "Configuration": {
+        "Workload": "blocking",
+        "Mode": "automatic",
+        "Repetition": 9,
+        "InitialThreads": 16,
+        "MaxThreads": 64,
+        "TaskCount": 5120,
+        "CpuIterations": 3489183,
+        "SleepMs": 50
+      },
+      "ElapsedMs": 15347.1819,
+      "EnqueueMs": 1.2214,
+      "CpuMs": 593.75,
+      "TasksPerSecond": 333.6117362367354,
+      "PeakBusyWorkers": 26,
+      "PeakThreadCount": 26,
+      "ParticipatingThreads": 26,
+      "Checksum": 13109760
+    },
+    {
+      "Configuration": {
+        "Workload": "blocking",
+        "Mode": "fixed",
+        "Repetition": 10,
+        "InitialThreads": 16,
+        "MaxThreads": 64,
+        "TaskCount": 5120,
+        "CpuIterations": 3489183,
+        "SleepMs": 50
+      },
+      "ElapsedMs": 19861.9778,
+      "EnqueueMs": 1.6933,
+      "CpuMs": 156.25,
+      "TasksPerSecond": 257.7789609653073,
+      "PeakBusyWorkers": 16,
+      "PeakThreadCount": 16,
+      "ParticipatingThreads": 16,
+      "Checksum": 13109760
+    },
+    {
+      "Configuration": {
+        "Workload": "blocking",
+        "Mode": "automatic",
+        "Repetition": 10,
+        "InitialThreads": 16,
+        "MaxThreads": 64,
+        "TaskCount": 5120,
+        "CpuIterations": 3489183,
+        "SleepMs": 50
+      },
+      "ElapsedMs": 15374.9687,
+      "EnqueueMs": 0.7512,
+      "CpuMs": 437.5,
+      "TasksPerSecond": 333.00880801142705,
+      "PeakBusyWorkers": 26,
+      "PeakThreadCount": 26,
+      "ParticipatingThreads": 26,
+      "Checksum": 13109760
+    },
+    {
+      "Configuration": {
+        "Workload": "blocking",
+        "Mode": "dotnet",
+        "Repetition": 10,
+        "InitialThreads": 16,
+        "MaxThreads": 64,
+        "TaskCount": 5120,
+        "CpuIterations": 3489183,
+        "SleepMs": 50
+      },
+      "ElapsedMs": 15669.1017,
+      "EnqueueMs": 2.6452,
+      "CpuMs": 203.125,
+      "TasksPerSecond": 326.75772345009415,
+      "PeakBusyWorkers": 29,
+      "PeakThreadCount": 29,
+      "ParticipatingThreads": 29,
+      "Checksum": 13109760
+    }
+  ]
+}
