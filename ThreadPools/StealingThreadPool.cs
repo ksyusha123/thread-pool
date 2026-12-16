@@ -8,14 +8,19 @@ namespace CustomThreadPool.ThreadPools;
 
 public class StealingThreadPool : IThreadPool
 {
-    private readonly int threadsCount = Environment.ProcessorCount;
-    private readonly ConcurrentQueue<Action> queue = new ConcurrentQueue<Action>();
+    private readonly ConcurrentQueue<Action> queue = new();
     private readonly Dictionary<int, WorkStealingQueue<Action>> workers;
     private int processedTasksCount;
-    private int waitingThreadsCount;
+    private readonly SemaphoreSlim availableTasks = new(0);
 
-    public StealingThreadPool()
+    public StealingThreadPool() : this(Environment.ProcessorCount)
     {
+    }
+
+    public StealingThreadPool(int threadsCount)
+    {
+        ArgumentOutOfRangeException.ThrowIfNegativeOrZero(threadsCount);
+
         workers = new Dictionary<int, WorkStealingQueue<Action>>();
         var threads = new Thread[threadsCount];
         for (var i = 0; i < threadsCount; i++)
@@ -31,16 +36,15 @@ public class StealingThreadPool : IThreadPool
 
     public void EnqueueAction(Action action)
     {
-        if (workers.TryGetValue(Thread.CurrentThread.ManagedThreadId, out var wsq))
+        if (workers.TryGetValue(Environment.CurrentManagedThreadId, out var wsq))
             wsq.LocalPush(action);
         else
-        {
             queue.Enqueue(action);
-            UnlockOneWorker();
-        }
+
+        availableTasks.Release();
     }
 
-    public long GetTasksProcessedCount() => processedTasksCount;
+    public long GetTasksProcessedCount() => Volatile.Read(ref processedTasksCount);
 
     private void DoWork(WorkStealingQueue<Action> workQueue)
     {
@@ -55,24 +59,20 @@ public class StealingThreadPool : IThreadPool
 
     private Action GetAction(WorkStealingQueue<Action> workQueue)
     {
-        if (workQueue.TryLocalPop(out var action))
-        {
-            return action;
-        }
+        availableTasks.Wait();
 
         while (true)
         {
-            if (queue.TryDequeue(out action))
+            if (workQueue.TryLocalPop(out var action) ||
+                queue.TryDequeue(out action) ||
+                TryStealAction(workQueue, out action))
             {
                 return action;
             }
 
-            if (TryStealAction(workQueue, out action))
-            {
-                return action;
-            }
-
-            SleepUntilNewAction();
+            // A permit reserves one task, but TrySteal may fail on lock contention.
+            // Retry without consuming another permit or going back to sleep.
+            Thread.Yield();
         }
     }
 
@@ -89,32 +89,5 @@ public class StealingThreadPool : IThreadPool
         }
 
         return false;
-    }
-
-    private void SleepUntilNewAction()
-    {
-        lock (queue)
-        {
-            waitingThreadsCount++;
-            try
-            {
-                Monitor.Wait(queue);
-            }
-            finally
-            {
-                waitingThreadsCount--;
-            }
-        }
-    }
-
-    private void UnlockOneWorker()
-    {
-        if (waitingThreadsCount > 0)
-        {
-            lock (queue)
-            {
-                Monitor.Pulse(queue);
-            }
-        }
     }
 }

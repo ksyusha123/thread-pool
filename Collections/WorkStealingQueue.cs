@@ -5,11 +5,11 @@ namespace CustomThreadPool.Collections;
 
 public class WorkStealingQueue<T>
 {
-    private const int InitialSize = 32;
-    private readonly object mForeignLock = new object();
-    private T[] mArray = new T[InitialSize];
+    private const int initialSize = 32;
+    private readonly object mForeignLock = new();
+    private T[] mArray = new T[initialSize];
     private volatile int mHeadIndex;
-    private int mMask = InitialSize - 1;
+    private int mMask = initialSize - 1;
     private volatile int mTailIndex;
 
     public bool IsEmpty => mHeadIndex >= mTailIndex;
